@@ -38,7 +38,7 @@ nav a:hover, nav .active, .back-link { color: var(--accent); }
 .portrait-placeholder { background: #e8ded6; min-height: 440px; color: var(--accent); font-family: 'Space Grotesk'; font-size: 1.5rem; }
 .project-card { background: var(--white); border: 1px solid var(--line); }
 .project-visual { color: var(--white); font-family: 'Space Grotesk'; font-size: 1.7rem; min-height: 230px; }
-.visual-one { background: #4659a8; } .visual-two { background: #1e806d; } .visual-three { background: #cc7142; }
+.visual-one { background: #4659a8; } .visual-two { background: #1e806d; } .visual-three { background: #cc7142; } .visual-four { background: #7a4e9e; } .visual-five { background: #286f87; }
 .project-info { padding: 1.5rem; } .project-info h2 { margin: .4rem 0; } .project-info a { color: var(--accent); font-weight: 700; }
 .project-info a span { font-size: 1.4rem; margin-left: .3rem; }
 .skills-grid { margin-top: 4rem; }
