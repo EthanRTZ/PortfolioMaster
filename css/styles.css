@@ -59,6 +59,10 @@ h1 {
     font-size: clamp(2.25rem, 7vw, 5.5rem);
 }
 
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+}
+
 h2 { font-size: clamp(1.35rem, 3vw, 2.25rem); }
 h3 { font-size: 1.05rem; }
 
