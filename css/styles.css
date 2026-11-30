@@ -57,6 +57,10 @@ h1 {
     font-size: clamp(1.9rem, 4vw, 3.8rem);
 }
 
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+}
+
 h2 { font-size: clamp(1.35rem, 3vw, 2.25rem); }
 h3 { font-size: 1.05rem; }
 
@@ -257,6 +261,8 @@ nav .active {
 }
 
 .intro { padding-bottom: 7rem; }
+
+.featured-projects { padding-bottom: 7rem; }
 
 .cards,
 .project-grid,
