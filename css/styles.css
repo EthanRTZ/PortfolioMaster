@@ -220,22 +220,17 @@ nav .active {
     image-rendering: pixelated;
 }
 
-.hero-card::before {
-    content: "";
-    width: 32px;
-    height: 48px;
-    background:
-        linear-gradient(var(--cream), var(--cream)) 8px 0 / 16px 8px no-repeat,
-        linear-gradient(var(--cream), var(--cream)) 4px 8px / 24px 16px no-repeat,
-        linear-gradient(var(--coral), var(--coral)) 8px 24px / 16px 16px no-repeat,
-        linear-gradient(var(--cream), var(--cream)) 0 40px / 12px 8px no-repeat,
-        linear-gradient(var(--cream), var(--cream)) 20px 40px / 12px 8px no-repeat;
-    filter: drop-shadow(8px 8px 0 rgba(0, 0, 0, .35));
-    animation: sprite-bob 1s steps(2) infinite;
+.hero-avatar {
+    width: 52%;
+    height: 78%;
+    margin-bottom: 1.5rem;
+    object-fit: contain;
+    image-rendering: pixelated;
+    filter: drop-shadow(7px 8px 0 rgba(0, 0, 0, .35));
 }
 
 .hero-card::after {
-    content: "PLAYER 1";
+    content: "LVL 03";
     position: absolute;
     right: 1rem;
     bottom: 1rem;
@@ -254,10 +249,6 @@ nav .active {
     margin: 0;
     font-family: 'Courier New', monospace;
     font-size: .55rem;
-}
-
-@keyframes sprite-bob {
-    50% { transform: translateY(-5px); }
 }
 
 .intro { padding-bottom: 7rem; }
