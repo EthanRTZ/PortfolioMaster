@@ -210,20 +210,23 @@ nav .active {
 
 .hero-card {
     position: relative;
-    min-height: 390px;
+    min-height: 500px;
     border: 3px solid var(--cream);
+    padding: 1.25rem 1rem 4rem;
     background:
         linear-gradient(90deg, transparent 49%, rgba(78, 225, 193, .12) 50%, transparent 51%) 0 0 / 32px 32px,
         linear-gradient(transparent 49%, rgba(78, 225, 193, .12) 50%, transparent 51%) 0 0 / 32px 32px,
         var(--night-2);
     box-shadow: 10px 10px 0 var(--mint), -10px -10px 0 rgba(255, 112, 102, .75);
     image-rendering: pixelated;
+    flex-direction: column;
 }
 
 .hero-avatar {
-    width: 52%;
-    height: 78%;
-    margin-bottom: 1.5rem;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 430px;
     object-fit: contain;
     image-rendering: pixelated;
     filter: drop-shadow(7px 8px 0 rgba(0, 0, 0, .35));
@@ -311,7 +314,7 @@ nav .active {
     margin-top: 4rem;
 }
 
-.about-avatar { min-height: 360px; }
+.about-avatar { min-height: 500px; }
 
 .profile-section { margin-top: 5rem; }
 .profile-section > h2 { margin-bottom: 1.5rem; }
@@ -616,7 +619,11 @@ nav .active {
         padding-bottom: 5rem;
         padding-top: 3rem;
     }
-    .hero-card { min-height: 280px; }
+    .hero-card {
+        min-height: 390px;
+        padding-bottom: 3.2rem;
+    }
+    .hero-avatar { max-height: 330px; }
     .three-columns,
     .project-grid,
     .skills-grid { grid-template-columns: 1fr; }
