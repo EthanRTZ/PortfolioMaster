@@ -3,33 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="À propos de Votre Nom.">
-    <title>À propos | Votre Nom</title>
+    <meta name="description" content="Parcours, formation et centres d'intérêt d'Ethan Rietz, étudiant en BUT Informatique.">
+    <title>À propos | Ethan Rietz</title>
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
     <header class="site-header">
-        <a class="logo" href="../index.html">Votre<span>Nom</span></a>
+        <a class="logo" href="../index.html">Ethan<span>Rietz</span></a>
         <nav aria-label="Navigation principale">
             <a href="../index.html">Accueil</a>
-            <a class="active" href="a-propos.html">À propos</a>
+            <a class="active" aria-current="page" href="a-propos.html">À propos</a>
             <a href="projets.html">Projets</a>
             <a href="competences.html">Compétences</a>
+            <a href="contact.html">Contact</a>
         </nav>
     </header>
-    <main class="container page-content">
+    <main id="contenu" class="container page-content">
         <p class="eyebrow">À propos</p>
-        <h1>Un peu de contexte.</h1>
+        <h1>Mon parcours.</h1>
         <div class="about-grid">
-            <div class="portrait-placeholder">Votre photo</div>
+            <div class="hero-card about-avatar" aria-hidden="true"><p>AVATAR PIXEL · LVL 3</p></div>
             <div>
-                <h2>Bonjour, moi c'est Votre Nom.</h2>
-                <p>Je suis un développeur passionné par la création de produits numériques utiles et bien pensés. J'aime apprendre, expérimenter et travailler sur des projets qui ont du sens.</p>
-                <p>Ce portfolio présente mon parcours, mes compétences et quelques réalisations. N'hésitez pas à me contacter pour échanger sur un projet.</p>
-                <a class="button button-primary" href="mailto:contact@example.com">Prendre contact</a>
+                <h2>Bonjour, moi c'est Ethan.</h2>
+                <p>Je suis étudiant en troisième année de BUT Informatique à l'IUT Belfort-Montbéliard, dans le parcours Réalisation d'applications : conception, développement et validation.</p>
+                <p>J'aime apprendre en réalisant des projets concrets, du jeu vidéo aux applications web et de bureau. Mes expériences m'ont amené à travailler sur des interfaces, des bases de données et des fonctionnalités applicatives, seul comme en équipe.</p>
+                <div class="actions">
+                    <a class="button button-primary" href="../Rietz-Ethan_CV.pdf" download>Télécharger mon CV</a>
+                    <a class="button button-secondary" href="contact.html">Me contacter</a>
+                </div>
             </div>
         </div>
+
+        <section class="profile-section" aria-labelledby="formation-title">
+            <p class="eyebrow">Parcours</p>
+            <h2 id="formation-title">Formation et expérience</h2>
+            <ol class="timeline">
+                <li class="timeline-item">
+                    <h3>Stage professionnel · SP Informatique</h3>
+                    <p>Avril – juillet 2026 · Développement d'une application avec WinDev.</p>
+                </li>
+                <li class="timeline-item">
+                    <h3>BUT Informatique · IUT Belfort-Montbéliard</h3>
+                    <p>2024 – 2027 · 3e année, parcours Réalisation d'applications : conception, développement et validation.</p>
+                </li>
+                <li class="timeline-item">
+                    <h3>Baccalauréat général · Lycée Gustave Courbet</h3>
+                    <p>2024 · Spécialités Mathématiques et Numérique et sciences informatiques.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="profile-section" aria-labelledby="veille-title">
+            <p class="eyebrow">En dehors du code</p>
+            <h2 id="veille-title">Veille et centres d'intérêt</h2>
+            <p>Je consulte régulièrement <a class="inline-link" href="https://www.phoronix.com/" target="_blank" rel="noopener noreferrer">Phoronix</a> et <a class="inline-link" href="https://www.developpez.com/" target="_blank" rel="noopener noreferrer">Developpez.com</a> pour suivre l'actualité informatique. Je m'intéresse aussi aux jeux de stratégie et de tactique, à la musculation et à la course à pied.</p>
+        </section>
     </main>
-    <footer class="site-footer"><p>© 2025 Votre Nom</p><a href="mailto:contact@example.com">Me contacter</a></footer>
+    <footer class="site-footer">
+        <p>© 2026 Ethan Rietz</p>
+        <div class="footer-links">
+            <a href="contact.html">Contact</a>
+            <a href="../Rietz-Ethan_CV.pdf" download>CV PDF</a>
+        </div>
+    </footer>
 </body>
 </html>

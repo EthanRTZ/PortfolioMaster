@@ -3,47 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Les projets d'Ethan Rietz.">
+    <meta name="description" content="Projets personnels et universitaires d'Ethan Rietz : jeux, applications et développement web.">
     <title>Projets | Ethan Rietz</title>
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
     <header class="site-header">
         <a class="logo" href="../index.html">Ethan<span>Rietz</span></a>
         <nav aria-label="Navigation principale">
             <a href="../index.html">Accueil</a>
             <a href="a-propos.html">À propos</a>
-            <a class="active" href="projets.html">Projets</a>
+            <a class="active" aria-current="page" href="projets.html">Projets</a>
             <a href="competences.html">Compétences</a>
+            <a href="contact.html">Contact</a>
         </nav>
     </header>
-    <main class="container page-content">
+    <main id="contenu" class="container page-content">
         <p class="eyebrow">Sélection</p>
         <h1>Mes projets.</h1>
-        <p class="lead">Une sélection de projets épinglés sur GitHub pour découvrir mes réalisations et les technologies que j'explore.</p>
+        <p class="lead">Projets personnels et universitaires : chaque fiche présente son contexte, son objectif, les technologies utilisées et un lien vers le dépôt.</p>
         <div class="project-grid">
             <article class="project-card">
-                <div class="project-visual visual-one">poke_proj</div>
-                <div class="project-info"><p class="tag">Python · Jeu</p><h2>poke_proj</h2><p>Un projet Python autour de l'univers Pokémon.</p><a href="https://github.com/EthanRTZ/poke_proj" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>→</span></a></div>
+                <a class="project-visual visual-one" href="projets/projet-poke-proj.html" aria-label="Découvrir le projet poke_proj">
+                    <img src="../assets/images/creature-pixel.svg" alt="Petite créature originale en pixel-art pour poke_proj" loading="lazy" decoding="async">
+                    <span>Compagnon pixel</span>
+                </a>
+                <div class="project-info">
+                    <p class="tag">Python · Pygame</p>
+                    <h2>poke_proj</h2>
+                    <p>Un projet de jeu personnel autour de l'univers Pokémon.</p>
+                    <a class="project-detail-link" href="projets/projet-poke-proj.html">Contexte et détails <span aria-hidden="true">→</span></a>
+                    <a href="https://github.com/EthanRTZ/poke_proj" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </article>
             <article class="project-card">
-                <div class="project-visual visual-two">FPSUnity</div>
-                <div class="project-info"><p class="tag">C# · Unity</p><h2>FPSUnity</h2><p>Un projet de jeu à la première personne développé avec Unity.</p><a href="https://github.com/EthanRTZ/FPSUnity" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>→</span></a></div>
+                <a class="project-visual visual-two" href="projets/projet-fpsunity.html" aria-label="Découvrir le projet FPSUnity">
+                    <img src="../assets/images/epee-pixel.svg" alt="Épée pixel-art pour FPSUnity" loading="lazy" decoding="async">
+                    <span>Épée pixel</span>
+                </a>
+                <div class="project-info">
+                    <p class="tag">C# · Unity</p>
+                    <h2>FPSUnity</h2>
+                    <p>Un projet de jeu à la première personne développé avec Unity.</p>
+                    <a class="project-detail-link" href="projets/projet-fpsunity.html">Contexte et détails <span aria-hidden="true">→</span></a>
+                    <a href="https://github.com/EthanRTZ/FPSUnity" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </article>
             <article class="project-card">
-                <div class="project-visual visual-three">SAE_2.126</div>
-                <div class="project-info"><p class="tag">Java · Application</p><h2>SAE_2.126</h2><p>Un projet universitaire Java avec une interface graphique.</p><a href="https://github.com/EthanRTZ/SAE_2.126" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>→</span></a></div>
+                <a class="project-visual visual-three" href="projets/projet-sae-2-126.html" aria-label="Découvrir le projet SAE_2.126">
+                    <img src="../assets/images/ordinateur-pixel.svg" alt="Ordinateur pixel-art pour SAE_2.126" loading="lazy" decoding="async">
+                    <span>Ordinateur rétro</span>
+                </a>
+                <div class="project-info">
+                    <p class="tag">Java · JavaFX</p>
+                    <h2>SAE_2.126 · Puissance X</h2>
+                    <p>Une version graphique du jeu Puissance 4 réalisée dans un projet universitaire.</p>
+                    <a class="project-detail-link" href="projets/projet-sae-2-126.html">Contexte et détails <span aria-hidden="true">→</span></a>
+                    <a href="https://github.com/EthanRTZ/SAE_2.126" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </article>
             <article class="project-card">
-                <div class="project-visual visual-four">EmuHub</div>
-                <div class="project-info"><p class="tag">Python · Desktop</p><h2>EmuHub</h2><p>Un hub local PySide6 pour organiser et lancer des jeux avec leurs émulateurs.</p><a href="https://github.com/EthanRTZ/EmuHub" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>→</span></a></div>
+                <a class="project-visual visual-four" href="projets/projet-emuhub.html" aria-label="Découvrir le projet EmuHub">
+                    <img src="../assets/images/cartouche-pixel.svg" alt="Cartouche pixel-art pour EmuHub" loading="lazy" decoding="async">
+                    <span>Cartouche rétro</span>
+                </a>
+                <div class="project-info">
+                    <p class="tag">Python · PySide6</p>
+                    <h2>EmuHub</h2>
+                    <p>Un hub local pour organiser et lancer des jeux avec leurs émulateurs.</p>
+                    <a class="project-detail-link" href="projets/projet-emuhub.html">Contexte et détails <span aria-hidden="true">→</span></a>
+                    <a href="https://github.com/EthanRTZ/EmuHub" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </article>
             <article class="project-card">
-                <div class="project-visual visual-five">SAE_S3</div>
-                <div class="project-info"><p class="tag">Vue · Web</p><h2>SAE_S3</h2><p>Une application web développée dans le cadre du projet Golden Coast.</p><a href="https://github.com/EthanRTZ/SAE_S3" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>→</span></a></div>
+                <a class="project-visual visual-five" href="projets/projet-sae-s3.html" aria-label="Découvrir le projet SAE_S3">
+                    <img src="../assets/images/coquillage-pixel.svg" alt="Coquillage pixel-art pour le projet Golden Coast" loading="lazy" decoding="async">
+                    <span>Coquillage pixel</span>
+                </a>
+                <div class="project-info">
+                    <p class="tag">Vue.js · API REST</p>
+                    <h2>SAE_S3 · Golden Coast</h2>
+                    <p>Un projet universitaire de gestion d'un festival et de ses services.</p>
+                    <a class="project-detail-link" href="projets/projet-sae-s3.html">Contexte et détails <span aria-hidden="true">→</span></a>
+                    <a href="https://github.com/EthanRTZ/SAE_S3" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </article>
         </div>
     </main>
-    <footer class="site-footer"><p>© 2025 Ethan Rietz</p><a href="mailto:contact@example.com">Me contacter</a></footer>
+    <footer class="site-footer">
+        <p>© 2026 Ethan Rietz</p>
+        <div class="footer-links">
+            <a href="contact.html">Contact</a>
+            <a href="../Rietz-Ethan_CV.pdf" download>CV PDF</a>
+        </div>
+    </footer>
 </body>
 </html>

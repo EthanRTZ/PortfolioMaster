@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacter Ethan Rietz par e-mail ou via GitHub.">
+    <title>Contact | Ethan Rietz</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+        <a class="logo" href="../index.html">Ethan<span>Rietz</span></a>
+        <nav aria-label="Navigation principale">
+            <a href="../index.html">Accueil</a>
+            <a href="a-propos.html">À propos</a>
+            <a href="projets.html">Projets</a>
+            <a href="competences.html">Compétences</a>
+            <a class="active" aria-current="page" href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main id="contenu" class="container page-content">
+        <p class="eyebrow">Contact</p>
+        <h1>Parlons de votre projet.</h1>
+        <p class="lead">Une question sur mon parcours ou l'un de mes projets ? Vous pouvez m'écrire directement ou préparer un message avec le formulaire.</p>
+        <div class="contact-grid">
+            <section class="contact-card" aria-labelledby="coordonnees-title">
+                <h2 id="coordonnees-title">Me joindre</h2>
+                <div class="contact-method">
+                    <strong>E-mail</strong>
+                    <a class="inline-link" href="mailto:rietz.ethan@gmail.com">rietz.ethan@gmail.com</a>
+                </div>
+                <div class="contact-method">
+                    <strong>GitHub</strong>
+                    <a class="inline-link" href="https://github.com/EthanRTZ" target="_blank" rel="noopener noreferrer">github.com/EthanRTZ</a>
+                </div>
+                <div class="contact-method">
+                    <strong>CV</strong>
+                    <a class="inline-link" href="../Rietz-Ethan_CV.pdf" download>Télécharger mon CV (PDF)</a>
+                </div>
+            </section>
+
+            <form class="contact-form" id="contact-form" action="mailto:rietz.ethan@gmail.com" method="post" enctype="text/plain">
+                <h2>Préparer un e-mail</h2>
+                <label for="contact-name">Votre nom
+                    <input id="contact-name" name="name" type="text" autocomplete="name" required>
+                </label>
+                <label for="contact-email">Votre adresse e-mail
+                    <input id="contact-email" name="email" type="email" autocomplete="email" required>
+                </label>
+                <label for="contact-message">Votre message
+                    <textarea id="contact-message" name="message" rows="6" required></textarea>
+                </label>
+                <button class="button button-primary" type="submit">Ouvrir mon logiciel de messagerie</button>
+                <p class="form-note">Le formulaire prépare un e-mail dans votre application de messagerie. Il n'y a pas de serveur de formulaire : aucune donnée n'est envoyée depuis ce site.</p>
+            </form>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>© 2026 Ethan Rietz</p>
+        <div class="footer-links">
+            <a href="contact.html">Contact</a>
+            <a href="../Rietz-Ethan_CV.pdf" download>CV PDF</a>
+        </div>
+    </footer>
+    <script>
+        const contactForm = document.getElementById('contact-form');
+
+        contactForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const formData = new FormData(contactForm);
+            const subject = encodeURIComponent(`Message depuis le portfolio — ${formData.get('name')}`);
+            const body = encodeURIComponent(
+                `Nom : ${formData.get('name')}\nE-mail : ${formData.get('email')}\n\n${formData.get('message')}`
+            );
+
+            window.location.href = `mailto:rietz.ethan@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
+</body>
+</html>
