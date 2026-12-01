@@ -123,7 +123,7 @@ nav a {
     align-items: center;
     color: var(--muted);
     font-family: 'Courier New', monospace;
-    font-size: .65rem;
+    font-size: .8rem;
 }
 
 nav a:hover,
@@ -156,7 +156,7 @@ nav .active {
 .tag {
     color: var(--mint);
     font-family: 'Courier New', monospace;
-    font-size: .68rem;
+    font-size: .85rem;
     letter-spacing: .08em;
     text-transform: uppercase;
 }
@@ -232,27 +232,7 @@ nav .active {
     filter: drop-shadow(7px 8px 0 rgba(0, 0, 0, .35));
 }
 
-.hero-card::after {
-    content: "LVL 03";
-    position: absolute;
-    right: 1rem;
-    bottom: 1rem;
-    color: var(--mint);
-    font-family: 'Courier New', monospace;
-    font-size: .65rem;
-}
-
 .code-symbol { display: none; }
-
-.hero-card p {
-    position: absolute;
-    bottom: 2.5rem;
-    left: 1.25rem;
-    color: var(--cream);
-    margin: 0;
-    font-family: 'Courier New', monospace;
-    font-size: .55rem;
-}
 
 .intro { padding-bottom: 7rem; }
 
@@ -409,16 +389,6 @@ nav .active {
 
 .project-card:hover .project-visual img { transform: translateY(-5px); }
 
-.project-visual span {
-    position: absolute;
-    right: .8rem;
-    bottom: .7rem;
-    z-index: 1;
-    padding: .3rem .45rem;
-    border: 1px solid rgba(242, 240, 232, .5);
-    background: rgba(16, 19, 34, .72);
-}
-
 .visual-one { background: linear-gradient(135deg, #4659a8 50%, #5e73c5 50%); }
 .visual-two { background: linear-gradient(135deg, #1e806d 50%, #2aa18a 50%); }
 .visual-three { background: linear-gradient(135deg, #b65f42 50%, #d98256 50%); }
@@ -492,11 +462,109 @@ nav .active {
     filter: drop-shadow(10px 12px 0 rgba(16, 19, 34, .45));
 }
 
-.detail-visual span {
-    z-index: 1;
-    padding: .5rem .75rem;
+.project-carousel {
+    margin-top: 3rem;
+    border: 2px solid var(--line);
+    padding: 1.25rem;
+    background: var(--panel);
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, .25);
+}
+
+.project-carousel h2 {
+    margin: 0 0 1rem;
+    font-size: 1.2rem;
+}
+
+.project-carousel-viewport {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--night-2);
+    scroll-snap-type: x mandatory;
+}
+
+.project-carousel-track {
+    display: flex;
+}
+
+.project-carousel-slide {
+    position: relative;
+    display: grid;
+    flex: 0 0 100%;
+    height: clamp(240px, 55vw, 560px);
+    max-height: 65vh;
+    margin: 0;
+    place-items: center;
+    scroll-snap-align: start;
+    background: var(--night-2);
+}
+
+.project-carousel-slide img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.project-carousel-slide figcaption {
+    position: absolute;
+    right: .75rem;
+    bottom: .75rem;
+    left: .75rem;
+    width: fit-content;
+    max-width: calc(100% - 1.5rem);
+    padding: .35rem .6rem;
     border: 1px solid rgba(242, 240, 232, .5);
-    background: rgba(16, 19, 34, .72);
+    color: var(--cream);
+    background: rgba(16, 19, 34, .82);
+    font-size: .85rem;
+}
+
+.project-carousel-empty {
+    display: grid;
+    min-height: 240px;
+    margin: 0;
+    padding: 2rem;
+    place-items: center;
+    color: var(--muted);
+    text-align: center;
+}
+
+.project-carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.project-carousel-button {
+    min-width: 44px;
+    min-height: 44px;
+    border: 2px solid var(--cream);
+    color: var(--cream);
+    background: var(--night-2);
+    font: 700 1rem 'Courier New', monospace;
+    cursor: pointer;
+}
+
+.project-carousel-button:hover:not(:disabled) {
+    border-color: var(--mint);
+    color: var(--mint);
+}
+
+.project-carousel-button:disabled {
+    cursor: not-allowed;
+    opacity: .45;
+}
+
+.project-carousel-status {
+    min-width: 7rem;
+    margin: 0;
+    color: var(--cream);
+    font-family: 'Courier New', monospace;
+    font-size: .8rem;
+    text-align: center;
 }
 
 .detail-grid {
@@ -630,6 +698,9 @@ nav .active {
     .page-content { padding-top: 2rem; }
     .detail-visual { min-height: 300px; }
     .detail-visual img { width: 170px; height: 170px; }
+    .project-carousel { padding: .75rem; }
+    .project-carousel-slide { height: max(220px, 60vw); }
+    .project-carousel-empty { min-height: 220px; }
     .about-avatar { min-height: 280px; }
     .actions { align-items: stretch; flex-direction: column; }
     .button { text-align: center; }

@@ -25,8 +25,31 @@
         <h1>poke_proj</h1>
         <div class="detail-visual visual-one">
             <img src="../../assets/images/creature-pixel.svg" alt="Petite créature originale en pixel-art, illustration du thème du projet">
-            <span>Compagnon pixel</span>
         </div>
+        <section class="project-carousel" data-project-carousel role="region" aria-roledescription="carrousel" aria-label="Galerie d’images de poke_proj">
+            <h2>Galerie du projet</h2>
+            <div class="project-carousel-viewport" tabindex="0" aria-label="Images du projet poke_proj">
+                <div class="project-carousel-track">
+                    <figure class="project-carousel-slide">
+                        <img src="../../assets/projet/fond-poke.png" alt="Capture d’écran d’une scène du jeu poke_proj">
+                        <figcaption>Scène du jeu</figcaption>
+                    </figure>
+                    <figure class="project-carousel-slide">
+                        <img src="../../assets/projet/maison_pokeproj.png" alt="Maison et personnage dans poke_proj">
+                        <figcaption>Exploration des bâtiments</figcaption>
+                    </figure>
+                    <figure class="project-carousel-slide">
+                        <img src="../../assets/projet/dialogue_Pokeproj.png" alt="Dialogue avec un personnage dans poke_proj">
+                        <figcaption>Dialogue avec un personnage</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <div class="project-carousel-controls">
+                <button class="project-carousel-button" type="button" data-carousel-previous aria-label="Image précédente" disabled>←</button>
+                <p class="project-carousel-status" data-carousel-status aria-live="polite">1 / 3</p>
+                <button class="project-carousel-button" type="button" data-carousel-next aria-label="Image suivante" disabled>→</button>
+            </div>
+        </section>
         <div class="detail-grid">
             <section>
                 <h2>Contexte et objectif</h2>
@@ -62,5 +85,6 @@
             <a href="../../Rietz-Ethan_CV.pdf" download>CV PDF</a>
         </div>
     </footer>
+    <script src="../../js/project-carousel.js" defer></script>
 </body>
 </html>

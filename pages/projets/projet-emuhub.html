@@ -25,8 +25,20 @@
         <h1>EmuHub</h1>
         <div class="detail-visual visual-four">
             <img src="../../assets/images/cartouche-pixel.svg" alt="Cartouche de jeu en pixel-art, illustration du projet">
-            <span>Cartouche rétro</span>
         </div>
+        <section class="project-carousel" data-project-carousel role="region" aria-roledescription="carrousel" aria-label="Galerie d’images d’EmuHub">
+            <h2>Galerie du projet</h2>
+            <div class="project-carousel-viewport" tabindex="0" aria-label="Images du projet EmuHub">
+                <div class="project-carousel-track">
+                    <p class="project-carousel-empty">Les images de ce projet seront ajoutées ici.</p>
+                </div>
+            </div>
+            <div class="project-carousel-controls">
+                <button class="project-carousel-button" type="button" data-carousel-previous aria-label="Image précédente" disabled>←</button>
+                <p class="project-carousel-status" data-carousel-status aria-live="polite">Aucune image disponible.</p>
+                <button class="project-carousel-button" type="button" data-carousel-next aria-label="Image suivante" disabled>→</button>
+            </div>
+        </section>
         <div class="detail-grid">
             <section>
                 <h2>Contexte et objectif</h2>
@@ -62,5 +74,6 @@
             <a href="../../Rietz-Ethan_CV.pdf" download>CV PDF</a>
         </div>
     </footer>
+    <script src="../../js/project-carousel.js" defer></script>
 </body>
 </html>

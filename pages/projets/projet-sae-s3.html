@@ -25,8 +25,27 @@
         <h1>SAE_S3 · Golden Coast</h1>
         <div class="detail-visual visual-five">
             <img src="../../assets/images/coquillage-pixel.svg" alt="Coquillage en pixel-art, illustration du thème Golden Coast">
-            <span>Coquillage pixel</span>
         </div>
+        <section class="project-carousel" data-project-carousel role="region" aria-roledescription="carrousel" aria-label="Galerie d’images de Golden Coast">
+            <h2>Galerie du projet</h2>
+            <div class="project-carousel-viewport" tabindex="0" aria-label="Images du projet Golden Coast">
+                <div class="project-carousel-track">
+                    <figure class="project-carousel-slide">
+                        <img src="../../assets/projet/accuil_SAE3.png" alt="Page d’accueil du site Golden Coast">
+                        <figcaption>Page d’accueil</figcaption>
+                    </figure>
+                    <figure class="project-carousel-slide">
+                        <img src="../../assets/projet/map_SAE3.png" alt="Carte du festival Golden Coast">
+                        <figcaption>Carte du festival</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <div class="project-carousel-controls">
+                <button class="project-carousel-button" type="button" data-carousel-previous aria-label="Image précédente" disabled>←</button>
+                <p class="project-carousel-status" data-carousel-status aria-live="polite">1 / 2</p>
+                <button class="project-carousel-button" type="button" data-carousel-next aria-label="Image suivante" disabled>→</button>
+            </div>
+        </section>
         <div class="detail-grid">
             <section>
                 <h2>Contexte et objectif</h2>
@@ -62,5 +81,6 @@
             <a href="../../Rietz-Ethan_CV.pdf" download>CV PDF</a>
         </div>
     </footer>
+    <script src="../../js/project-carousel.js" defer></script>
 </body>
 </html>
